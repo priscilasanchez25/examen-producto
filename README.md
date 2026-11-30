@@ -1,5 +1,126 @@
 # Getting Started with Create React App
+# Proyecto React + Firebase
 
+## Descripción
+
+Este proyecto corresponde a una aplicación web desarrollada en React y Firebase como parte de la evaluación de Programación de Componentes.
+
+La aplicación permite registrar usuarios, iniciar sesión, completar un formulario de contacto y gestionar un carrito de compras mediante una lista de productos.
+
+## Tecnologías Utilizadas
+
+- React
+- Firebase Authentication
+- Firebase Firestore Database
+- Bootstrap 5
+- React Hooks (useState)
+- JavaScript
+- HTML5
+- CSS3
+
+## Funcionalidades Implementadas
+
+### Ejercicio 1: Lista de Productos y Carrito
+
+- Componente padre: ProductList.
+- Componente hijo: ProductCard.
+- Listado de productos utilizando map().
+- Comunicación entre componentes mediante props.
+- Comunicación hijo-padre mediante callbacks.
+- Carrito de compras utilizando useState.
+
+### Ejercicio 2: Formulario y Firestore
+
+- Formulario de contacto desarrollado en React.
+- Validación de campos.
+- Conexión a Firebase.
+- Almacenamiento de datos en Firestore Database.
+
+### Ejercicio 3: Firebase Auth y Upload
+
+- Registro de usuarios mediante Firebase Authentication.
+- Inicio de sesión mediante Firebase Authentication.
+- Componente para selección y carga de archivos.
+- Interfaz desarrollada utilizando Bootstrap.
+- Navegación entre pantallas mediante componentes React.
+
+## Estructura del Proyecto
+
+src/
+
+|-- components/
+
+|   |-- Login.jsx
+
+|   |-- Register.jsx
+
+|   |-- ContactForm.jsx
+
+|   |-- ProductList.jsx
+
+|   |-- ProductCard.jsx
+
+|   |-- Cart.jsx
+
+|   |-- UploadFile.jsx
+
+|
+
+|-- firebase/
+
+|   |-- firebaseConfig.js
+
+|
+
+|-- services/
+
+|   |-- authService.js
+
+|   |-- firestoreService.js
+
+|   |-- storageService.js
+
+|
+
+|-- App.jsx
+
+|-- index.js
+
+## Instalación
+
+1. Clonar el repositorio:
+
+git clone URL_DEL_REPOSITORIO
+
+2. Ingresar a la carpeta:
+
+cd nombre-proyecto
+
+3. Instalar dependencias:
+
+npm install
+
+4. Ejecutar la aplicación:
+
+npm start
+
+## Configuración Firebase
+
+Crear un proyecto en Firebase y configurar:
+
+- Authentication
+- Firestore Database
+- Storage (opcional)
+
+Posteriormente reemplazar los valores del archivo firebaseConfig.js por los entregados por Firebase Console.
+
+## Autor
+
+Priscila
+
+## Conclusión
+
+Durante el desarrollo de este proyecto se aplicaron conceptos de React, componentes reutilizables, manejo de estado, props, callbacks, Bootstrap y servicios de Firebase para construir una aplicación funcional orientada a la gestión de usuarios y productos.
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
